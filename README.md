@@ -1,6 +1,6 @@
 # SecretSantaWebApp
 
-The Secret Santa Web app generates pairings for the game. Only administrators can view all pairings, while each participant can see who they’ve been assigned to buy a gift for.
+The Secret Santa Web App generates pairings for the game. Only administrators can view all pairings, while each participant can see who they’ve been assigned to buy a gift for.
 
 ## Technologies Used
 
@@ -21,13 +21,13 @@ The Secret Santa Web app generates pairings for the game. Only administrators ca
 npm install
 ```
 
-2. Run the Angular frontend:
+2. Run the web application:
 
 ```bash
 ng serve
 ```
 
-3. Run the ASP.NET Core backend:
+3. Run the backend:
 
 ```bash
 dotnet run
