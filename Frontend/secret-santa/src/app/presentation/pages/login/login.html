@@ -1,0 +1,36 @@
+<main class="login-page">
+  <form
+    class="login-card"
+    (submit)="$event.preventDefault(); signIn(userNameInput.value, passwordInput)"
+  >
+    <h1>Secret Santa</h1>
+
+    <label for="user-name">Username</label>
+    <input id="user-name" #userNameInput autocomplete="username" required>
+
+    <label for="password">Password</label>
+    <input
+      id="password"
+      #passwordInput
+      type="password"
+      autocomplete="current-password"
+      required
+    >
+
+    <button type="submit" [disabled]="submitting()">Log in</button>
+  </form>
+
+  <dialog
+    #errorDialog
+    class="result-dialog"
+    aria-labelledby="login-error-title"
+    aria-describedby="login-error-message"
+  >
+    <h2 id="login-error-title">Login failed</h2>
+    <p id="login-error-message">{{ error() }}</p>
+
+    <form method="dialog">
+      <button type="submit" autofocus>Ok</button>
+    </form>
+  </dialog>
+</main>

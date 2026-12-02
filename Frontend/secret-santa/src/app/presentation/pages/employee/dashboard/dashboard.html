@@ -1,0 +1,16 @@
+<section class="employee-page" aria-label="Secret Santa assignment">
+  @if (error()) {
+    <div class="assignment-card">
+      <p class="assignment-label" role="alert">Could not load your assignment</p>
+    </div>
+  } @else if (receiverName(); as name) {
+    <div class="assignment-card">
+      <p class="assignment-label">You are the secret santa for</p>
+      <h1>{{ name }}</h1>
+    </div>
+  } @else if (receiverName() === null) {
+    <div class="assignment-card">
+      <p class="assignment-label">No receiver has been assigned to you yet</p>
+    </div>
+  }
+</section>

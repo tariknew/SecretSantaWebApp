@@ -1,0 +1,75 @@
+.login-page {
+  box-sizing: border-box;
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: #123b32;
+}
+
+.login-card {
+  box-sizing: border-box;
+  width: min(100%, 400px);
+  display: grid;
+  gap: 12px;
+  padding: 28px;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 12px 32px rgb(0 0 0 / 20%);
+}
+
+.login-card h1 {
+  margin: 0 0 12px;
+  text-align: center;
+}
+
+.login-card label {
+  font-weight: 600;
+}
+
+.login-card input,
+button {
+  padding: 10px 12px;
+  border: 1px solid #94a3b8;
+  border-radius: 6px;
+  font: inherit;
+}
+
+button {
+  background: #16644a;
+  border-color: #16644a;
+  color: #fff;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.65;
+  cursor: default;
+}
+
+.result-dialog {
+  box-sizing: border-box;
+  width: min(320px, calc(100% - 32px));
+  padding: 20px;
+  border: 1px solid #dee2e6;
+  border-radius: 8px;
+  box-shadow: 0 8px 28px rgb(0 0 0 / 18%);
+}
+
+.result-dialog::backdrop {
+  background: rgb(0 0 0 / 35%);
+}
+
+.result-dialog h2 {
+  margin: 0 0 8px;
+  font-size: 18px;
+}
+
+.result-dialog p {
+  margin: 0 0 16px;
+}
+
+.result-dialog form {
+  display: flex;
+  justify-content: flex-end;
+}

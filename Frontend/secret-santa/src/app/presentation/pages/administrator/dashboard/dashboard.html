@@ -1,0 +1,17 @@
+<h1>Dashboard</h1>
+
+@if (error()) {
+  <p role="alert">Could not load dashboard statistics</p>
+} @else if (stats(); as totals) {
+  <dl class="stats" aria-label="Dashboard totals">
+    <div class="stat-card stat-card--employees">
+      <dt>Total Employees</dt>
+      <dd>{{ totals.totalEmployees ?? '—' }}</dd>
+    </div>
+
+    <div class="stat-card stat-card--lists">
+      <dt>Total Generated Lists</dt>
+      <dd>{{ totals.totalGeneratedLists ?? '—' }}</dd>
+    </div>
+  </dl>
+}
