@@ -1,6 +1,6 @@
 # SecretSantaWebApp
 
-The Secret Santa app generates pairings for the game. Only administrators can view all pairings, while each participant can see who they’ve been assigned to buy a gift for.
+The Secret Santa Web app generates pairings for the game. Only administrators can view all pairings, while each participant can see who they’ve been assigned to buy a gift for.
 
 ## Technologies Used
 
